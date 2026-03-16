@@ -1,0 +1,33 @@
+{
+  "name": "LAN Chat",
+  "short_name": "LANChat",
+  "description": "Local network chat application for instant messaging and file sharing",
+  "start_url": "login.html",
+  "display": "standalone",
+  "background_color": "#6366f1",
+  "theme_color": "#6366f1",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon-192.png.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["social", "communication"],
+  "shortcuts": [
+    {
+      "name": "Open Chat",
+      "short_name": "Chat",
+      "url": "chat.html",
+      "description": "Open the chat interface"
+    }
+  ]
+}
